@@ -35,8 +35,8 @@
 | `id`           | integer   | not null, primary key |
 | `body`         | string    |     |
 | `rating`      | integer   | not null              |
-| `user_id`     | integer     | not null              |
-| `business_id`    | integer    | not null              |
+| `user_id`     | integer     | not null, foreign_key             |
+| `business_id`    | integer    | not null, foreign_key              |
 | `created_at`      | datetime  | not null                |
 | `updated_at`      | datetime  | not null                |
 
