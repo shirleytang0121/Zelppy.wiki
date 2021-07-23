@@ -12,3 +12,19 @@
 | `updated_at`      | datetime  | not null                |
 
 ## `business`
+| Column Name  | Data Type | Info                  |
+|--------------|-----------|-----------------------|
+| `id`           | integer   | not null, primary key |
+| `name`         | string    | not null, index       |
+| `address`      | string    | not null              |
+| `city`         | string    | not null              |
+| `state`        | string    | not null              |
+| `zipcode`      | integer   | not null              |
+| `hours`        | string    | not null              |
+| `phone number` | integer   | not null              |
+| `website`      | string    |                       |
+| `latitude`     | float     | not null              |
+| `longitude`    | float     | not null              |
+| `created_at`      | datetime  | not null                |
+| `updated_at`      | datetime  | not null                |
+
