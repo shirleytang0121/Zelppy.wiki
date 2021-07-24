@@ -18,7 +18,6 @@
 |--------------|-----------|-----------------------|
 | `id`           | integer   | not null, primary key |
 | `name`         | string    | not null, index       |
-| `category`        | string    | not null              |
 | `address`      | string    | not null              |
 | `city`         | string    | not null              |
 | `state`        | string    | not null              |
