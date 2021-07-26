@@ -97,8 +97,8 @@
 	},
 	errors: {
 		userErrors: ["Incorrect username/password combination"],
-		businessErrors: [],
-                reviewErrors: []
+		businessErrors: ["business name can't be empty"],
+                reviewErrors: ["rating can't be empty"]
 	}
 }
 
