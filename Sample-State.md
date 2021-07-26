@@ -1,3 +1,4 @@
+```javascript
 {
     entities: {
 		users: {
@@ -92,12 +93,12 @@
 		currentUser: 1
 	},
 	ui: {
-		modalOpen: true
+		 loading: true/false
 	},
 	errors: {
 		userErrors: ["Incorrect username/password combination"],
-		sessionErrors: [],
 		businessErrors: [],
-        reviewErrors: []
+                reviewErrors: []
 	}
 }
+
