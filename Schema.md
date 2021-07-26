@@ -3,8 +3,8 @@
 |-----------------|-----------|-------------------------|
 | `id`              | integer   | not null, primary key   |
 | `email`           | string    | not null, unique, index |
-| `last name`       | string    | not null                |
-| `first name`      | string    | not null                |
+| `lastname`       | string    | not null                |
+| `firstname`      | string    | not null                |
 | `password_digest` | string    | not null                |
 | `session_token`   | string    | not null, unique, index |
 | `birthday`        | datetime  |                         |
@@ -23,7 +23,7 @@
 | `state`        | string    | not null              |
 | `zipcode`      | integer   | not null              |
 | `hours`        | string    | not null              |
-| `phone number` | integer   | not null              |
+| `phone_number` | integer   | not null              |
 | `website`      | string    |                       |
 | `latitude`     | float     | not null              |
 | `longitude`    | float     | not null              |
@@ -37,7 +37,7 @@
 |--------------|-----------|-----------------------|
 | `id`           | integer   | not null, primary key |
 | `body`         | string    |     |
-| `price range`      | string   |              |
+| `price_range`      | string   |              |
 | `rating`      | integer   | not null              |
 | `user_id`     | integer     | not null, foreign_key             |
 | `business_id`    | integer    | not null, foreign_key              |
