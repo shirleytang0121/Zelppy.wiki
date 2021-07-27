@@ -4,4 +4,4 @@
 * ### [Schema](https://github.com/shirleytang0121/Zelppy/wiki/Schema)
 * ### [Sample State](https://github.com/shirleytang0121/Zelppy/wiki/Sample-State)
 * ### Backend Routes
-* ### Frontend Routes
+* ### [Frontend Routes](https://github.com/shirleytang0121/Zelppy/wiki/Frontend-Routes)
