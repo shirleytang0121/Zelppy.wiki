@@ -17,6 +17,7 @@
 * `/businesses/:id`
      - `businessesDetails`
      - `reviewsIndex`
+        - `reviewsIndexItem`
 
 
 
