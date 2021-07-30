@@ -22,14 +22,14 @@
 * `/businesses/new`
      - `businessForm`
 
-* `/businesses/:id/edit`
+* `/businesses/businessId/edit`
      - `businessForm`
 
 
 * `/reviews/new`
      - `reviewsForm`
 
-* `/reviews/:id/edit`
+* `/reviews/reviewIs/edit`
      - `reviewsForm`
   
 
