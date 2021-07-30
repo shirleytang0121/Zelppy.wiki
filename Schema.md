@@ -47,7 +47,7 @@
 * `user_id` references users
 * `buniness_id` references business
 
-## `Likes`
+## `likes`
 | Column Name  | Data Type | Info                  |
 |--------------|-----------|-----------------------|
 | `id`           | integer   | not null, primary key |
