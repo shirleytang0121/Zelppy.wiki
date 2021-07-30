@@ -2,11 +2,11 @@
 | Column Name     | Data Type | Info                    |
 |-----------------|-----------|-------------------------|
 | `id`              | integer   | not null, primary key   |
-| `email`           | string    | not null, unique, index |
+| `email`           | string    | not null, unique, indexed |
 | `lastname`       | string    | not null                |
 | `firstname`      | string    | not null                |
 | `password_digest` | string    | not null                |
-| `session_token`   | string    | not null, unique, index |
+| `session_token`   | string    | not null, unique, indexed |
 | `birthday`        | datetime  |                         |
 | `created_at`      | datetime  | not null                |
 | `updated_at`      | datetime  | not null                |
@@ -17,7 +17,7 @@
 | Column Name  | Data Type | Info                  |
 |--------------|-----------|-----------------------|
 | `id`           | integer   | not null, primary key |
-| `name`         | string    | not null, index       |
+| `name`         | string    | not null, indexed       |
 | `address`      | string    | not null              |
 | `city`         | string    | not null              |
 | `state`        | string    | not null              |
@@ -62,7 +62,7 @@
 | Column Name  | Data Type | Info                  |
 |--------------|-----------|-----------------------|
 | `id`           | integer   | not null, primary key |
-| `category_name`         | string    |   not null, unique, index  |
+| `category_name`         | string    |   not null, unique, indexed  |
 * index on `category_name`, unique:true
 
 ## `business_categories`
