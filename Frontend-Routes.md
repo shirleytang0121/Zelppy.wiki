@@ -25,6 +25,12 @@
 * `/businesses/:id/edit`
      - `businessForm`
 
+
+* `/reviews/new`
+     - `reviewsForm`
+
+* `/reviews/:id/edit`
+     - `reviewsForm`
   
 
 
