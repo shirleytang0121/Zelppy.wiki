@@ -14,7 +14,7 @@
 * `/businesses`
   - `businessesIndex`
      - `businessesIndexItem`
-* `/businesses/:id`
+* `/businesses/:businessId`
      - `businessesDetails`
      - `reviewsIndex`
         - `reviewsIndexItem`
@@ -22,14 +22,14 @@
 * `/businesses/new`
      - `businessForm`
 
-* `/businesses/businessId/edit`
+* `/businesses/:businessId/edit`
      - `businessForm`
 
 
 * `/reviews/new`
      - `reviewsForm`
 
-* `/reviews/reviewIs/edit`
+* `/reviews/:reviewIs/edit`
      - `reviewsForm`
   
 
