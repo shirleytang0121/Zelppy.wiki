@@ -6,7 +6,7 @@
 
 ***  
 * `/`
-   - `main page`
+   - `mainPage`
 * `/login`
   - `sessionForm`
 * `/signup`
