@@ -19,6 +19,15 @@
      - `reviewsIndex`
         - `reviewsIndexItem`
 
+* `/businesses/new`
+     - `businessForm`
+
+* `/businesses/:id/edit`
+     - `businessForm`
+  
+
+
+
 
 
 
