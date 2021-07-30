@@ -24,6 +24,7 @@
 
 * `/businesses/:id/edit`
      - `businessForm`
+
   
 
 
