@@ -9,9 +9,8 @@
 * Business show on the main page
 * The user can click on the business name to see its details
 * The user can create update or delete the business
-###   4.Reviews/Likes (2 Days)
+###   4.Reviews (2 Days)
 * The user can create update or delete the reviews
-* The user can like others reviews
 ###   5. Google Map API (1 Day)
 * The user can know the location of the business
 ###   6.Search by Category(1.5 Days)
