@@ -47,16 +47,6 @@
 * `user_id` references users
 * `buniness_id` references business
 
-## `likes`
-| Column Name  | Data Type | Info                  |
-|--------------|-----------|-----------------------|
-| `id`           | integer   | not null, primary key |
-| `user_id`     | integer     | not null, foreign_key             |
-| `review_id`    | integer    | not null, foreign_key              |
-| `created_at`      | datetime  | not null                |
-| `updated_at`      | datetime  | not null                |
-* `user_id` references users
-* `review_id` references reviews
 
 ## `categories`
 | Column Name  | Data Type | Info                  |
